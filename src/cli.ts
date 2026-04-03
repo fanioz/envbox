@@ -8,7 +8,7 @@ import { runList } from "./commands/list.js";
 const program = new Command();
 
 program
-  .name("envcrypt")
+  .name("envseal")
   .description("Encrypt, sync, and inject .env files")
   .version("1.0.0");
 

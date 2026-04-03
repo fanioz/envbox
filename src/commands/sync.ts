@@ -7,7 +7,7 @@ export function runSync(baseDir: string, env: string): void {
   const vaultPath = getVaultPath(baseDir);
 
   if (!existsSync(vaultPath)) {
-    console.error("No .env.lock found. Run `envcrypt init` first.");
+    console.error("No .env.lock found. Run `envseal init` first.");
     process.exit(1);
   }
 
