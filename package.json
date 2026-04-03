@@ -1,10 +1,10 @@
 {
-  "name": "envguard",
+  "name": "envbox",
   "version": "1.0.0",
   "description": "Encrypt, sync, and inject .env files. Zero-config, zero-login, works offline.",
   "type": "module",
   "bin": {
-    "envguard": "./dist/cli.js"
+    "envbox": "./dist/cli.js"
   },
   "files": [
     "dist"
