@@ -1,10 +1,10 @@
 {
-  "name": "envseal",
+  "name": "envguard",
   "version": "1.0.0",
   "description": "Encrypt, sync, and inject .env files. Zero-config, zero-login, works offline.",
   "type": "module",
   "bin": {
-    "envseal": "./dist/cli.js"
+    "envguard": "./dist/cli.js"
   },
   "files": [
     "dist"

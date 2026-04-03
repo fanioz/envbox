@@ -4,7 +4,7 @@ export function runList(baseDir: string): void {
   const envs = listEnvironments(baseDir);
 
   if (envs.length === 0) {
-    console.log("No environments found. Use `envseal sync <env>` to save environments.");
+    console.log("No environments found. Use `envguard sync <env>` to save environments.");
     return;
   }
 
